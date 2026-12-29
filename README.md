@@ -1,28 +1,30 @@
 # Rockola
 
-Reproductor de música para Mac pensado para audiófilos y músicos: reproducción gapless, ecualizador y EQ paramétrico, vúmetros, forma de onda, afinador, metrónomo, letras sincronizadas y más. Gratuito y de código abierto.
+**English** · [Español](README.es.md)
 
-![Rockola, ventana principal](docs/principal.png)
+A music player for Mac built for audiophiles and musicians: gapless playback, graphic and parametric EQ, VU meters, waveform, tuner, metronome, synced lyrics and more. Free and open source. Available in English, Spanish, German, French, Japanese and Portuguese.
 
-## Descargar
-Baja la última versión desde [Releases](https://github.com/bainoslp/rockola/releases/latest). La app no está firmada por Apple: la primera vez, clic derecho > **Abrir**.
+![Rockola main window](docs/principal.png)
 
-## Requisitos (para ejecutar desde el código)
-- macOS, Python 3.12 o superior con Tk
-- `brew install rubberband` (tempo y tono)
+## Download
+Get the latest version from [Releases](https://github.com/bainoslp/rockola/releases/latest). The app is not signed by Apple: the first time, right-click > **Open**.
+
+## Requirements (to run from source)
+- macOS, Python 3.12 or newer with Tk
+- `brew install rubberband` (tempo and pitch)
 - `pip3 install -r requirements.txt`
 
-## Ejecutar
+## Run
 ```bash
 python3 player_app.py
 ```
-Los datos (biblioteca, carátulas) se guardan en `~/Library/Application Support/Rockola/`.
+Your data (library, covers) is stored in `~/Library/Application Support/Rockola/`.
 
-## Empaquetar (desarrolladores)
+## Build the app (developers)
 ```bash
 python3 build_release.py --install
 ```
 
-## Licencia
-Rockola es software libre bajo la **GNU General Public License v3.0 o posterior** (GPL-3.0-or-later). Consulta [LICENSE](LICENSE) y [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-Tu música y las carátulas de tu biblioteca no forman parte del proyecto ni se distribuyen con él.
+## License
+Rockola is free software under the **GNU General Public License v3.0 or later** (GPL-3.0-or-later). See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Your music and your library's cover art are not part of the project and are not distributed with it.
