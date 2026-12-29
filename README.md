@@ -1,8 +1,13 @@
 # Rockola
 
-Reproductor de música para Mac pensado para audiófilos: reproducción gapless, ecualizador y EQ paramétrico, vúmetros, forma de onda, afinador, metrónomo, letras sincronizadas y más. Gratuito y de código abierto.
+Reproductor de música para Mac pensado para audiófilos y músicos: reproducción gapless, ecualizador y EQ paramétrico, vúmetros, forma de onda, afinador, metrónomo, letras sincronizadas y más. Gratuito y de código abierto.
 
-## Requisitos
+![Rockola, ventana principal](docs/principal.png)
+
+## Descargar
+Baja la última versión desde [Releases](https://github.com/bainoslp/rockola/releases/latest). La app no está firmada por Apple: la primera vez, clic derecho > **Abrir**.
+
+## Requisitos (para ejecutar desde el código)
 - macOS, Python 3.12 o superior con Tk
 - `brew install rubberband` (tempo y tono)
 - `pip3 install -r requirements.txt`
