@@ -28,6 +28,9 @@ Your data (library, covers) is stored in `~/Library/Application Support/Rockola/
 python3 build_release.py --install
 ```
 
+## Development
+Rockola was written with the assistance of AI (Claude, by Anthropic); the author directs the design and product decisions.
+
 ## License
 Rockola is free software under the **GNU General Public License v3.0 or later** (GPL-3.0-or-later). See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 Your music and your library's cover art are not part of the project and are not distributed with it.
