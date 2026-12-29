@@ -9,6 +9,9 @@ Reproductor de música para Mac pensado para audiófilos y músicos: reproducci�
 ## Descargar
 Baja la última versión desde [Releases](https://github.com/bainoslp/rockola/releases/latest). La app no está firmada por Apple: la primera vez, clic derecho > **Abrir**.
 
+## Apoyo
+Rockola es gratis. Si te gusta, puedes [apoyar su desarrollo en Ko-fi](https://ko-fi.com/bainoslp).
+
 ## Requisitos (para ejecutar desde el código)
 - macOS, Python 3.12 o superior con Tk
 - `brew install rubberband` (tempo y tono)
