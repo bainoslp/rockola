@@ -9,6 +9,9 @@ A music player for Mac built for audiophiles and musicians: gapless playback, gr
 ## Download
 Get the latest version from [Releases](https://github.com/bainoslp/rockola/releases/latest). The app is not signed by Apple: the first time, right-click > **Open**.
 
+## Support
+Rockola is free. If you enjoy it, you can [support its development on Ko-fi](https://ko-fi.com/bainoslp).
+
 ## Requirements (to run from source)
 - macOS, Python 3.12 or newer with Tk
 - `brew install rubberband` (tempo and pitch)
