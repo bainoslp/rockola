@@ -1,0 +1,41 @@
+# Datos personales y de usuario: nunca al repositorio
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+covers_cache/
+art_cache/
+logs/
+.license
+MIGRADO.txt
+
+# Compilación y copias
+build/
+build_stage/
+dist/
+dist_release/
+backups/
+__pycache__/
+*.pyc
+*.bak
+*.bak_*
+*.zip
+*.dmg
+.DS_Store
+
+# Material interno
+capturas/
+_capturas_publicar/
+_publicar/
+revision_visual_*.png
+harmony_eval*
+harmony_proto.py
+index.html
+index.html.bak
+app.py
+library.db
+HOJA_DE_RUTA.md
+CLAUDE.md
+check_layout.py
+AppIcon.icns
+GUIA_PUBLICAR_GITHUB.md
