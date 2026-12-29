@@ -1,0 +1,9 @@
+customtkinter
+pillow
+mutagen
+soundfile
+sounddevice
+numpy
+scipy
+imageio-ffmpeg
+requests

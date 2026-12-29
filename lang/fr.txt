@@ -1,0 +1,737 @@
+0|Masquer paroles
+1|Afficher paroles
+2|Aucun résultat
+3|La file est vide
+4|✕ Retirer de la file
+5|+ À la file
+6|Texte plus grand (⌘+)
+7|Texte plus petit (⌘−)
+8|Barre de temps
+9|Ligne
+10|Barre en ligne
+11|Barre en forme d'onde
+12|Forme d'onde ou ligne discrète. Les colonnes du spectre restent visibles.
+13|Téléchargement des images…
+14|＋ Enregistrer A-B
+15|✕ Supprimer les boucles
+16|albums
+17|Édition
+18|Infos
+19|🎞 Style ▾
+20|📶 VU-mètres ▾
+21|Crossfeed (casque)
+22|ReplayGain (piste / album)
+23|Mode exclusif (Hog Mode)
+24|DSP et son
+25|Affichage
+26|Musiciens
+27|En ligne et IA
+28|Exporter
+29|Moteur Bit-Perfect
+30|Sortie sans DSP ni volume modifié quand tout est neutre.
+31|Préréglages et réglage par bande ; « Plat » garde le son d'origine.
+32|Convolution (correction de salle)
+33|Applique une réponse impulsionnelle (WAV REW/Dirac). Désactivé par défaut ; resélectionner pour arrêter.
+34|EQ paramétrique
+35|6 bandes (type, fréquence, gain, Q), en série avec l'EQ 10 bandes.
+36|📊 VU XL
+37|Grand VU-mètre analogique dans sa fenêtre.
+38|Pochettes
+39|Cherche les pochettes manquantes sur iTunes et dans le dossier.
+40|MusicBrainz
+41|Consulte label, dates, pays et autres éditions de l'album. Ne modifie rien.
+42|Analyse le spectre et signale un CD suréchantillonné ou une source avec pertes.
+43|Change le tempo sans la hauteur (et inversement) avec Rubberband, avec mode travail. Désactivé par défaut.
+44|Forme d'onde agrandie qui suit la lecture (4–120 s), clic pour aller, boucle A-B.
+45|Métronome et décompte
+46|Clic au BPM de la piste (ou tap), mesure 2/3/4/6 et décompte de 4 avant A.
+47|Exporter la boucle A-B
+48|Enregistre A-B (tempo/hauteur actifs) en WAV 24 bits ; l'original est intact.
+49|Estime tempo et tonalité de la piste (local, hors ligne).
+50|Atelier d'harmonie
+51|Saisissez accords ou notes : tonalité, gamme, degrés, accords suivants, capo et diagrammes.
+52|Accordeur chromatique par micro ou ligne : note, cents, A4 réglable et préréglages.
+53|Tous
+54|★ Favoris
+55|Groupé
+56|Artiste (A-Z)
+57|Album (A-Z)
+58|Année (récentes)
+59|Liste
+60|Liste compacte
+61|Liste détaillée
+62|Grille
+63|Normal
+64|Grand
+65|Très grand
+66|Vinyle
+67|Pochette
+68|Cassette
+69|Aiguille
+70|Colonnes
+71|Forme d'onde
+72|Visualiseur
+73|Espagnol
+74|Anglais
+75|Colonnes de spectre ou forme d'onde dans la barre du bas.
+76|⟲ Boucler l'extrait
+77|✕ Effacer la boucle
+78|Annuler
+79|Glissez sur la barre pour choisir l'extrait
+80|Glissez sur la barre de progression. Les bords sont mobiles.
+81|⟲  Choisir l'extrait en glissant
+82|Choisir l'extrait en glissant
+83|Voir en colonnes
+84|Voir en forme d'onde
+85|Boucles…
+86|Change les couleurs et la texture de l'app.
+87|Agrandit le disque et la barre de lecture.
+88|Affichage : vinyle, pochette fixe ou cassette.
+89|Niveaux à aiguille ou barres LED.
+90|Bibliothèque en liste, compacte, détaillée ou grille.
+91|Choisissez les boutons sous le titre en cours.
+92|Mélange légèrement les canaux pour casque. Altère le signal.
+93|Égalise le volume entre pistes ou albums. Altère le signal.
+94|Bruit infime évitant la distorsion quand volume ou DSP agissent.
+95|Réserve la sortie audio à Rockola.
+96|Choisissez le dossier de votre musique.
+97|Cherche les fichiers nouveaux ou modifiés.
+98|Relit tous les fichiers. Plus long.
+99|Cherche les pochettes manquantes.
+100|Vérifie le dossier toutes les 10 minutes.
+101|Choisissez le fournisseur d'IA ; clé dans le Trousseau.
+102|Langue de traduction des paroles.
+103|Traduction sous chaque ligne. Envoie les paroles à un service en ligne.
+104|Langue de l'interface. Après redémarrage.
+105|Voir ou activer votre licence.
+106|Égaliseurs, correction de salle, VU-mètres et trajet du signal.
+107|Accordeur, métronome, accords, tempo et boucles.
+108|Vérifier la qualité audio et l'édition.
+109|Explique chaque outil.
+110|Réglez graves, médiums et aigus.
+111|6 bandes à fréquence, gain et largeur libres.
+112|Charger un filtre de salle (WAV). Resélectionner pour l'ôter.
+113|VU-mètres en grand.
+114|Indique si l'audio est bit-perfect et ce qui le modifie.
+115|Accordez votre instrument au micro.
+116|Clic à votre tempo ou celui de la piste.
+117|Tonalité, gamme, progression et diagrammes.
+118|Vitesse ou hauteur séparément.
+119|Répète l'extrait entre A et B.
+120|Enregistre A-B dans un nouveau WAV.
+121|Onde agrandie pour viser un point précis.
+122|Estime tempo et tonalité.
+123|Signale un hi-res qui ressemble à un CD suréchantillonné.
+124|Label, date, autres éditions. Fichiers inchangés.
+125|Cliquer pour ouvrir.
+126|Atelier d'harmonie (accords)
+127|Boucle A-B  (oui / non)
+128|Exporter la boucle A-B…
+129|Accordeur
+130|Métronome
+131|Zoom sur l'onde
+132|Vues  ▾
+133|Outils  ▾
+134|⚙  Réglages
+135|Ajouter
+136|Réglages…  (⌘,)
+137|Guide des outils
+138|Guide des outils…
+139|Ce que fait chaque outil. Cliquez pour l'ouvrir.
+140|Son
+141|Musicien
+142|Analyse de l'album
+143|Consulter MusicBrainz
+144|Lecture
+145|Vue
+146|Apparence
+147|Paroles et IA
+148|Langue et licence
+149|Personnaliser les raccourcis…
+150|Configurer l'IA…
+151|Style du lecteur
+152|Vue des albums
+153|VU-mètres
+154|Traduire les paroles en
+155|Surveiller le dossier (oui/non)
+156|Égaliseur 10 bandes
+157|Convolution (correction de salle)…
+158|🎚 Égaliseur
+159|Afficher/masquer la bibliothèque  (⌘L)
+160|Afficher/masquer la colonne droite  (⌘⇧L)
+161|Infos album
+162|Paroles
+163|Radio Hi-Fi
+164|Accords / Tabs
+165|Lecture / pause  (espace)
+166|Précédent
+167|Suivant
+168|Piste favorite (oui/non)
+169|Aléatoire (oui/non)
+170|Répéter (mode)
+171|Placer A ici  ( [ )
+172|Placer B ici  ( ] )
+173|Activer la boucle A-B
+174|Dither TPDF (oui/non)
+175|Mode exclusif (oui/non)
+176|Mini lecteur  (⌘M)
+177|piste
+178|pistes
+179|+  À la fin de la file
+180|+ File
+181|Accords
+182|Activer
+183|Analyse...
+184|Analyser l'album (IA)
+185|Fichier
+186|Avis
+187|Année :
+188|Balance G/D :
+189|Bibliothèque
+190|Bibliothèque complète
+191|Supprimer
+192|Supprimer la clé
+193|Boucle A-B
+194|Recherche...
+195|Recherche…
+196|Chercher
+197|Chercher en ligne
+198|Chercher les pochettes
+199|Calcul…
+200|Dossier
+201|Dossier de musique…
+202|Dossier surveillé
+203|Capo :
+204|Tonalité
+205|Construire
+206|Convolution
+207|Crossfeed (oui/non)
+208|Crossfeed binaural (casque)
+209|Détecteur de faux hi-res
+210|Disque : auto
+211|Dither TPDF
+212|Durée
+213|Modifier
+214|Modifier / Coller
+215|Modifier les infos…
+216|Choisissez un album à gauche
+217|En attente
+218|● En attente
+219|Erreur audio
+220|Erreur de streaming
+221|Analyse...
+222|Style du lecteur
+223|Style : LED
+224|Style : aiguille
+225|Exporter la boucle
+226|Finder
+227|Format
+228|Forcer la réanalyse
+229|Rotation : oui
+230|Enregistré
+231|Enregistrer
+232|Enregistrer
+233|Enregistrer la boucle
+234|Enregistrer la boucle sous
+235|Garder pour cette piste
+236|Outils
+237|INTELLIGENCE ARTIFICIELLE
+238|Intelligence artificielle (option)
+239|Intelligence artificielle coupée
+240|Voir l'album dans la bibliothèque
+241|Aller à l'album en cours
+242|Licence / Rockola Pro…
+243|Effacer
+244|Vider la file
+245|File de lecture
+246|MONITEUR
+247|Placer A ici (position actuelle)
+248|Placer B ici (position actuelle)
+249|Meilleur capo
+250|Mode Mini
+251|Mode exclusif
+252|Mode travail (avec boucle A-B)
+253|Afficher le fichier dans le Finder
+254|Afficher dans le Finder
+255|Rien à analyser.
+256|Aucune piste en lecture.
+257|OPTIONS
+258|Oublier
+259|Paramétrique…
+260|Test…
+261|Tester la clé
+262|Retirer la boucle
+263|RG ALB
+264|Réanalyser le dernier dossier
+265|Réanalyse complète...
+266|Ressources en ligne (option)
+267|ReplayGain (mode)
+268|Tout réinitialiser
+269|Réinitialiser
+270|Trajet du signal
+271|Choisissez un album
+272|Choisissez le dossier racine de votre musique
+273|Choisissez une image de pochette
+274|Similaires
+275|Sans pochette
+276|Aucune lecture
+277|Sans\npochette
+278|Sans\npochette
+279|Thème
+280|Taille
+281|Tempo et hauteur
+282|Reprendre des Tabs
+283|Ton :
+284|Traduction des paroles (option)
+285|Traduire les paroles (en ligne)
+286|Votre bibliothèque
+287|Titre
+288|Surveiller le dossier (10 min)
+289|Vitrine de l'album (pochette 3D…)
+290|Grands VU-mètres (VU XL)
+291|Volume du clic
+292|Zoom :
+293|Modèle
+294|Minimal  (⌘⇧M)
+295|Plein écran  (F11)
+296|Lecteur dans la fenêtre  (⌘⇧V)
+297|Lire maintenant
+298|↳  Lire ensuite
+299|↳ Lire ensuite
+300|▶  Lire maintenant
+301|▶ Lire maintenant
+302|▶  Lire l'album
+303|▶ Écouter
+304|▶ Tout
+305|▶ Lancer le métronome
+306|■ Arrêter le métronome
+307|▸ Avancé
+308|▸ Historique
+309|☰ Pistes
+310|◈  Vitrine de l'album
+311|◈  Vitrine de l'album en cours
+312|◈ Vitrine
+313|☁ En ligne
+314|⛶  Lecteur
+315|⛶  Mode lecteur (plein écran)
+316|⛶ Mode lecteur (plein écran)  F11
+317|◱  Mini lecteur
+318|⏭  Suivant
+319|⏮  Précédent
+320|⏯  Lecture / pause
+321|⏱  Tempo et hauteur
+322|⋯  Plus
+323|🎚  Égaliseur
+324|🎸  Musicien
+325|🔍  Album ou artiste (⌘F)
+326|✕  Retirer de la file
+327|✕ Quitter
+328|〰  Zoom sur l'onde
+329|⟲  Activer la boucle A-B
+330|★  Favori (oui/non)
+331|☆  Favori (oui/non)
+332|♡  Piste favorite (oui/non)
+333|▭ Vue lecteur (dans la fenêtre)  ⌘⇧V
+334|◧ Vue minimale (bibliothèque + disque)  ⌘⇧M
+335|★ Bit-Perfect (voir trajet)
+336|★ TRAJET BIT-PERFECT SANS PERTE
+337|● TRAJET SANS DSP (VOLUME NUMÉRIQUE)
+338|✦ TRAJET DSP HAUTE PRÉCISION (FLOAT 32 BITS ; EQ 64 BITS)
+339|Lancez un titre pour charger les accords
+340|Analyse du tempo…
+341|File mise à jour
+342|Recherche sur LaCuerda.net / Songsterr...
+343|Artiste - Titre à chercher...
+344|Coller l'URL du flux (MP3/AAC/FLAC)...
+345|Écouter l'URL
+346|Diffusion en direct (Hi-Fi)
+347|RADIOS AUDIOPHILES EN DIRECT (AVEC DSP ET VU)
+348|Choisissez un album pour voir son format.
+349|Tout ce que fait Rockola. « Ouvrir » y mène directement.
+350|Ouvrir la page pour obtenir la clé
+351|Configurer l'IA (Gemini, ChatGPT, Claude, DeepSeek…)
+352|Clé effacée du Trousseau. IA coupée pour ce fournisseur.
+353|Saisissez les accords (ou notes) puis « Construire ».
+354|Estimation automatique : à vérifier à l'oreille.
+355|Nom de la boucle (couplet, solo, pont…) :
+356|Décompte de 4 puis lecture (depuis A)
+357|Activer tempo/hauteur (Rubberband)
+358|Activer l'EQ 10 bandes
+359|Actualiser les paroles (LRCLIB)
+360|Actualiser la critique Wikipédia
+361|Artiste de l'album :
+362|Titre de l'album :
+363|Défilement auto
+364|BPM de la piste
+365|BPM et tonalité
+366|Égaliseur paramétrique
+367|Consultation de MusicBrainz et Cover Art Archive… (quelques secondes)
+368|Réponse impulsionnelle (WAV/FLAC)
+369|Vue Accords
+370|Jouez une note…
+371|Mini
+372|Marquer
+373|FLAC-CUE et plage dynamique (DR)
+374|Bit-Perfect et mode exclusif
+375|VU-mètres analogiques
+376|Égaliseur avancé
+377|Boucles A-B enregistrées
+378|Vitesse et hauteur
+379|Accords et atelier d'harmonie
+380|Saisissez votre clé de licence.
+381|Activation pas encore disponible.
+382|Serveur de licences injoignable. Vérifiez la connexion.
+383|Cette clé n'est pas pour Rockola.
+384|Clé non valide.
+385|Rockola Pro activé ! Fonctionne hors ligne.
+386|Jour clair
+387|Salle d'écoute
+388|Coupée : ajoutez votre clé pour l'analyse, les similaires et les accords IA.
+389|Infos album
+390|Aucune correspondance
+391|Google Gemini (offre gratuite)
+392|1. Allez sur aistudio.google.com/apikey avec votre compte Google.\n2. « Créer une clé API ».\n3. Copiez-la et collez-la ici.\nOffre gratuite (limites quotidiennes) ; sans carte.
+393|1. Allez sur platform.openai.com/api-keys et connectez-vous.\n2. « Create new secret key », copiez.\n3. Collez ici.\nAttention : l'API est facturée à part, hors ChatGPT Plus.
+394|1. Allez sur console.anthropic.com/settings/keys et connectez-vous.\n2. « Create Key », copiez.\n3. Collez ici.\nL'API utilise le crédit du compte, hors abonnement Claude.
+395|DeepSeek (très économique)
+396|1. Créez un compte sur platform.deepseek.com.\n2. « API keys » > « Create new API key », copiez.\n3. Collez ici.\nPayant à l'usage mais très peu cher (≈0,15 USD par million de tokens en entrée et 0,6 en sortie ; un album coûte une fraction de centime). Aucun crédit offert n'est indiqué : voyez platform.deepseek.com.
+397|Compatible OpenAI (OpenRouter, Groq, Ollama…)
+398|Tout service à API type OpenAI convient. Indiquez l'URL de base et le modèle :\n• OpenRouter : https://openrouter.ai/api/v1 (clé : openrouter.ai/keys ; modèles gratuits)\n• Groq : https://api.groq.com/openai/v1 (console.groq.com/keys ; gratuit)\n• Ollama sur le Mac : http://localhost:11434/v1 (sans clé, ex. llama3.2)
+399|Le fournisseur renvoie l'erreur {} : {}
+400|Chaleur analogique (lampes)
+401|Acoustique et voix
+402|Brillance audiophile
+403|Changer de vue : minimale, lecteur, plein écran ou mini
+404|Tempo et hauteur indépendants
+405|Répéter un extrait A-B  ( [  ]  \ )
+406|Accordeur chromatique
+407|Style : vinyle, pochette ou cassette
+408|Grands VU-mètres
+409|Vue lecteur dans la fenêtre  (⌘⇧V)
+410|Vue minimale : bibliothèque + disque  (⌘⇧M)
+411|⋯ Plus
+412|Piste précédente
+413|Piste suivante
+414|Répéter (non / file / piste)
+415|Marquer le début A  ( [ )
+416|Marquer la fin B  ( ] )
+417|Activer la boucle A-B  ( \ )
+418|Lire tout l'album
+419|Ajouter l'album à la file
+420|Modifier titre, artiste, année, pochette
+421|Ouvrir le dossier dans le Finder
+422|Afficher/masquer les pistes
+423|Vitrine : pochette 3D, disque, dos, livret
+424|Chercher la pochette (iTunes)
+425|Choisir la pochette dans un fichier
+426|Choisir et analyser le dossier
+427|Élargir la bibliothèque / revenir
+428|Replier ou déplier les artistes
+429|Afficher/masquer la bibliothèque
+430|Album favori (oui/non)
+431|Vider la file
+432|Crossfeed (mélange G/D pour casque)
+433|ReplayGain (nivelle le volume)
+434|Autres actions : mini, pochettes, réanalyse, thème…
+435|Découpe les albums en image unique (.flac / .ape / .wav avec .cue ou .iso SACD) en pistes FLAC pures :\n• Fréquence et bits d'origine (Bit-Perfect).\n• Métadonnées et pochette dans « Tracks_FLAC », puis réindexation.
+436|Piste trop courte
+437|Aucune donnée audio
+438|Seulement 16 bits effectifs dans un conteneur {} bits.
+439|Spectre coupé à ≈{} kHz pour {} kHz d'échantillonnage (typique d'un CD suréchantillonné).
+440|Contenu jusqu'à ≈{} kHz sur {} kHz possibles.
+441|Inspecteur du signal — télémétrie Bit-Perfect
+442| (tuyau DXD direct en mémoire)
+443|Rockola — VU-mètres
+444|La clé contient des caractères non valides. Recopiez-la.
+445|Impossible d'enregistrer la clé dans le Trousseau.
+446|Clé refusée (401/403). Vérifiez-la, ses droits ou le solde.
+447|Quota épuisé ou trop de requêtes (429). Patientez.
+448|Modèle ou adresse introuvables (404). Vérifiez modèle et URL.
+449|IA coupée : ajoutez votre clé dans Réglages › Intelligence artificielle.
+450|Intelligence artificielle
+451|🎸 Accordeur
+452|  (non compris : {})
+453|Forme d'onde — {}
+454|EQ paramétrique — 6 bandes
+455|Vitrine de l'album
+456|Console DSP — EQ 10 bandes, crossfeed et balance
+457|Modifier les métadonnées
+458|Album sans titre
+459|Enregistré : la piste s'ouvrira avec ce tempo et ce ton (non bit-perfect).
+460|Mode exclusif ACTIVÉ sur « {} ».\nLes autres apps ne peuvent pas utiliser ce DAC tant qu'il est actif.
+461|Actif : {}\nAppliqué à la fréquence de chaque piste (≤2 s). ~23 ms de latence ; non bit-perfect.
+462|Vue : plein écran, fenêtre, minimale, mini ou vitrine
+463|Son, musicien et analyse de bibliothèque
+464|Afficher/masquer la bibliothèque  (⌘L)
+465|Choisir le dossier de musique
+466|Marquer la piste comme favorite
+467|ReplayGain : égalise pistes ou albums
+468|Double-clic : grands VU-mètres
+469|File de lecture et favoris
+470|Analyse des dossiers
+471|Liste / Grille
+472|Recherche et filtres
+473|Analyse Gemini
+474|Critique Wikipédia
+475|Export FLAC sans perte
+476|Raccourcis
+477|{} pistes ajoutées à la file.
+478|★ Retirer des favoris
+479|☆ Marquer favorite
+480|Export Bit-Perfect pour : {} - {}
+481|Rockola {} — {}
+482|MusicBrainz — {}
+483|Consultation de MusicBrainz…\n(lecture seule ; rien n'est modifié)
+484|Cette fonction utilise l'IA et demande votre propre clé (Gemini a une offre gratuite ; aussi OpenAI, Claude, DeepSeek…).\n\nLe reste de Rockola fonctionne sans. La configurer maintenant ? La marche à suivre est expliquée.
+485|Question à l'IA sur « {} - {} »...\nUn instant...
+486|Recherche d'albums proches de « {} - {} »...
+487|Analyse technique enregistrée dans l'album.
+488|Aucun accord trouvé automatiquement.\n\n1. Copiez accords ou tablature depuis LaCuerda.net ou Ultimate Guitar.\n2. « Modifier / Coller », collez (Cmd+V), puis « Enregistrer ».\nIls restent hors ligne avec capo et transposition.
+489|[Tablature trouvée sur Songsterr]\nArtiste : {}\nTitre : {}\nPistes :  {}\n\n« Web » ouvre le navigateur, « Modifier / Coller » enregistre hors ligne.
+490|Fichier introuvable : {}
+491|Coupure à ≈{} kHz : source avec pertes (MP3/AAC) ou filtre du master ?
+492|Suspect (source avec pertes)
+493|2. Analyse dynamique et gapless
+494|Dynamique : {}  |  Tampon gapless : {}
+495|3. Normalisation ReplayGain
+496|4. Égaliseur paramétrique DSP
+497|6. Sortie / DAC
+498|EN ATTENTE DU SIGNAL
+499|Connexion au fournisseur impossible (internet ou URL ?).
+500|Format de réponse inattendu.
+501|URL de base (« Compatible OpenAI » seulement)
+502|{} Hz · cible {} Hz · {} cents
+503|Am F C G   (séparés par des espaces ; 7, m7, maj7, sus4, /basse…)
+504|\n⚠ Ambigu : majeur et relatif mineur partagent les notes ; choisissez à l'oreille.
+505|\nAccords de la tonalité :  
+506|{} BPM
+507|Compte : 1 · 2 · 3 · 4 …
+508|Activer l'EQ (même interrupteur que le 10 bandes)
+509|Lancez d'abord une piste.
+510|librubberband manque.\nInstallez : brew install rubberband
+511|Tempo : {} %
+512|Ton : {} demi-tons
+513|{} | {}kHz/{}b | {}
+514|Mode exclusif DÉSACTIVÉ : les autres apps retrouvent le DAC.
+515|Appareil « {} » introuvable dans CoreAudio.
+516|Actif : {}\n\nLe désactiver (retour au bit-perfect) ?
+517|Impossible de charger ce fichier.
+518|Lancez ou sélectionnez une piste.
+519|Seuls les FLAC/WAV/AIFF accessibles sont analysés.
+520|Placez d'abord A et B (touches [ et ]).
+521|{}\n\nTempo : ≈{} BPM\nTonalité : {} (confiance {})\n\nEstimation : à vérifier à l'oreille.
+522|⌕  Pochette en ligne
+523|♩ Métronome
+524|Trajet signal
+525|+ Ajouter à la fin de la file
+526|Aucune écoute enregistrée.
+527|Séparer et exporter en FLAC (meilleure qualité)
+528|Choisissez d'abord un album dans la bibliothèque.
+529|Choisissez d'abord un album.
+530|Sortie changée : mode exclusif désactivé. Réactivez-le si besoin.
+531|ACTIVÉE : toutes les 10 minutes, recherche de nouveaux fichiers (sans les toucher).
+532|DÉSACTIVÉE.
+533|Tous vos albums ont une pochette.
+534|Recherche de {} pochettes...
+535|« Analyser l'album (IA) » (clé dans Réglages › Intelligence artificielle) crée la fiche et le guide d'écoute ; « Similaires » propose des œuvres proches.
+536|### RECOMMANDATIONS AUDIOPHILES PROCHES DE : {}\n\n
+537|Recherche sur Wikipédia...
+538|Aucune critique Wikipédia trouvée.
+539|Recherche des paroles...
+540|Recherche « {} »...
+541|Lancez d'abord un titre de la bibliothèque.
+542|Enregistré hors ligne ({})
+543|Impossible d'extraire la piste DSD de l'ISO.
+544|Bypass (sans altération)
+545|Enregistré. 
+546|✔ La clé fonctionne (réponse : {}).
+547|A C D E G   (notes séparées par des espaces)
+548|Aucun accord dans l'onglet Accords/Tabs. Cherchez-y d'abord (ou saisissez ici).
+549|\nProgression :  | 
+550|Suggestions : 
+551|Rockola peut chercher en ligne le dos, le disque et le livret de cet album.\n\n• Sites : musicbrainz.org et coverartarchive.org (gratuits, sans compte).\n• Seuls le titre et l'artiste sont envoyés.\n• Images dans le cache de l'app, pas dans vos dossiers.\n• Uniquement quand vous appuyez ici.\n\nAutoriser ?
+552|Placez d'abord A et B (touches [ et ]).
+553|ACTIVÉ : seulement quand volume ou DSP modifient le signal (16 ou 24 bits).
+554|DÉSACTIVÉ : aucun bruit ajouté ; bit-perfect inchangé.
+555|Impossible de prendre « {} »
+556|Export impossible : {}
+557|Analyse impossible : {}
+558|Sortie audio
+559|Chercher album, artiste, compositeur… (⌘F)
+560|Cliquer ou glisser pour aller · clic droit : boucles et analyse
+561|Spectre · clic droit : égaliseur et trajet
+562|Pochette en cours · clic droit : actions
+563|Trajet du signal : cliquer pour le détail
+564|Clic : lecture / pause · clic droit : actions
+565|▾ Historique
+566|Connexion à la radio impossible :\n{}
+567|La file de lecture est vide.
+568|Pas de {} pour cette piste. Ouvrez-la dans la fenêtre principale.
+569|\nExport terminé : {} pistes FLAC dans {}
+570|Aucun résultat MusicBrainz pour cet album.
+571|Consultation MusicBrainz impossible : {}
+572|Afficher/masquer file et onglets  (⌘⇧L)
+573|Année : {}
+574|⧉ {} autre(s) version(s) : {}
+575|Analyse automatique impossible :\n{}
+576|Traduction : quota gratuit épuisé (réessayez demain).
+577|Traduction : hors ligne ou service indisponible.
+578|Lancez d'abord un titre local.
+579|Rockola est complet sans IA. Avec votre clé : analyse d'albums,\nalbums proches et accords automatiques. La clé est gardée dans le Trousseau macOS,\njamais dans des fichiers ni dans l'app.
+580|Entrée audio inaccessible. Autorisez le Micro dans Réglages > Confidentialité et vérifiez l'entrée. ({})
+581|Notes
+582|Tap
+583|Sortie inaccessible : {}
+584|{} kHz
+585|Rotation : non
+586|Disque : CD
+587|Disque : vinyle
+588|Pochette pseudo-3D · dos 
+589|⚠ Actif, le trajet n'est plus bit-perfect.\nDésactivé, l'audio est intact.
+590|Chaque boucle augmente le tempo vers l'objectif.\nDépart au tempo ci-dessus (ex. 60 %).
+591|⚠ Non bit-perfect : volume {}%
+592|⚠ Non bit-perfect : {}
+593|RG PISTE
+594| (utilisé en exclusivité par le processus {}).
+595|Segment CUE non analysable.
+596|Enchaîne les pistes sans coupure.
+597|File, historique et favoris.
+598|Fenêtre compacte avec commandes et pochette.
+599|Avancer ou reculer de 10 secondes.
+600|Lecture/pause, suivant et précédent au clavier et via « À l'écoute » de macOS.
+601|Mélange doux des canaux pour casque.
+602|Égalise le volume sans compression.
+603|Évite la distorsion de quantification quand volume ou DSP agissent. Désactivé par défaut ; inactif à 100 % sans DSP.
+604|Balance gauche/droite (dans l'égaliseur).
+605|Réserve le DAC à cette app (CoreAudio). Désactivé par défaut ; réappuyer pour libérer.
+606|Sélecteur de sortie
+607|Choisir le DAC ou l'appareil audio (barre du bas).
+608|Forme d'onde
+609|Barre de progression avec onde ; clic pour aller.
+610|Spectre et VU-mètres
+611|Analyseur de spectre et VU-mètres en temps réel.
+612|Vinyle / pochette
+613|Vinyle tournant ou pochette selon le thème.
+614|Thèmes clairs et sombres (Réglages).
+615|Plage dynamique (DR)
+616|Score DR de chaque piste, avec les données techniques.
+617|Importe FLAC, WAV, AIFF, MP3, M4A, APE, WV, DSD, CUE et ISO (SACD).
+618|Changer l'affichage des albums.
+619|Recherche et filtres : favoris, Hi-Res, SACD/CUE.
+620|Modifier l'album
+621|Changer artiste, titre et année.
+622|Fiche et guide d'écoute générés par IA.
+623|Critique de l'album sur Wikipédia.
+624|Tablatures, transposition et défilement auto.
+625|Radios en direct de haute qualité.
+626|EXTRACTEUR ET CONVERTISSEUR AUDIOPHILE (FLAC SANS PERTE)
+627|Mise à jour de l'index...
+628|\nERREUR pendant l'export : {}
+629|Date : {}   Pays : {}   Statut : {}
+630|Code-barres : {}
+631|Supports : {}   Pistes : {}
+632|Type : {}   Première édition : {}
+633|{} pistes  ·  {} h de musique
+634|Rockola peut traduire les paroles ligne par ligne.\n\n• Service : MyMemory (api.mymemory.translated.net), gratuit, sans compte ; limite quotidienne.\n• Seul le texte des paroles est envoyé.\n• Les traductions sont gardées dans la bibliothèque.\n\nActiver ?
+635|Aucune parole trouvée.
+636|Erreur du serveur de paroles : {}
+637|Aucune entrée audio
+638|Aucune gamme ne correspond à ces notes.
+639| : {} lus.
+640|capo {} : {}/{} positions ouvertes ({}…)
+641|Sortie inaccessible : {} (mode exclusif actif ?)
+642|Disque
+643|Livret
+644|Extras
+645|de votre dossier ou téléchargé
+646|Disque (dossier ou téléchargé)
+647|Dos (dossier ou téléchargé)
+648|Dos généré avec la liste des pistes
+649|Extra {} sur {} · {} · ← → pour feuilleter
+650|Page {} sur {} · ← → pour feuilleter
+651|La file est vide. Double-cliquez un titre ou « ▶ Tout ».
+652|MusicBrainz a répondu HTTP {}
+653|Label : {}   Catalogue : {}
+654|DISQUE {}
+655|Aucune pochette en ligne trouvée.
+656|Piste {}
+657|Erreur : {}
+658|Vinyle généré avec la pochette
+659|CD généré avec la pochette
+660|\nAutres éditions :
+661|Pochettes : {}/{}...
+662|{} pochettes
+663|Pas encore d'extras. « ☁ En ligne » récupère bacs, disques bonus, affiches…
+664|Pas de livret.\nMettez ses pages (JPG/PNG) dans un sous-dossier « booklet » ou « scans »\nde l'album, ou nommez-les booklet-01.jpg.
+665|Impossible d'extraire la piste {} de l'ISO.
+666|Analyse... {}
+667|Source : {}
+668|… et {} autres pistes
+669|{} pistes · {} min
+670|Aucune correspondance exacte sur MusicBrainz.
+671|Album trouvé, mais sans images supplémentaires.
+672|{} images téléchargées de {} édition(s) (correspondance : {}).
+673|Aucune image téléchargée.
+674|Hors ligne ou service indisponible ({}). Rien n'a changé.
+675|majeur (ionien)
+676|mineur naturel (éolien)
+677|mineur harmonique
+678|mineur mélodique
+679|pentatonique majeure
+680|pentatonique mineure
+681|hors tonalité (emprunt ou couleur)
+682|Lecture locale (MP3, FLAC, WAV…)
+683|Bibliothèque, recherche et file de lecture
+684|FLAC
+685|Chercher les paroles
+686|Bit-Perfect
+687|Traduction
+688|Pop
+689|Rock
+690|Jazz
+691|Plat
+692|Aléatoire
+693|Répéter
+694|Désactivé
+695|Volume
+696|Sortie
+697|Musique
+698|Réglages
+699|Vues
+700|Arrêter
+701|Lancer
+702|Fermer
+703|OK
+704|Ouvrir
+705|Mesure
+706|Compte
+707|Sensibilité
+708|Guitare
+709|Basse
+710|Ukulélé
+711|Chromatique
+712|Dos
+713|Pochette 3D
+714|Tourner
+715|Fréquence
+716|Gain
+717|Type
+718|Cloche
+719|Plateau grave
+720|Plateau aigu
+721|Préréglage :
+722|Fournisseur
+723|SON
+724|BIBLIOTHÈQUE
+725|APPARENCE
+726|Allemand
+727|Français
+728|Japonais
+729|Portugais
+730|généré
+731|Plat (Bit-Perfect)
+732|Basses profondes
+733|Critique
+734|jusqu'à 90 %
+735|jusqu'à 100 %
+736|jusqu'à 110 %

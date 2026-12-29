@@ -1,0 +1,351 @@
+386|Daylight
+387|Listening Room
+388|Off: add your key to enable album analysis, similar albums and AI chords.
+389|Album info
+390|No match
+391|Google Gemini (free tier)
+392|1. Go to aistudio.google.com/apikey with your Google account.\n2. Press “Create API key”.\n3. Copy the key and paste it here.\nThere is a free tier (daily limits); no card needed.
+393|1. Go to platform.openai.com/api-keys and sign in.\n2. Press “Create new secret key” and copy it.\n3. Paste it here.\nNote: the API is billed separately and not included in ChatGPT Plus.
+394|1. Go to console.anthropic.com/settings/keys and sign in.\n2. Press “Create Key” and copy it.\n3. Paste it here.\nThe API uses account credit, separate from a Claude subscription.
+395|DeepSeek (very cheap)
+396|1. Create an account at platform.deepseek.com and sign in.\n2. Open “API keys”, press “Create new API key” and copy it.\n3. Paste it here.\nNot free: pay per use from your balance, but very cheap (currently ≈0.15 USD per million input tokens and 0.6 output; analyzing an album costs a fraction of a cent). The official page lists no free credit: check platform.deepseek.com for a welcome balance.
+397|OpenAI-compatible (OpenRouter, Groq, Ollama…)
+398|Any service with an OpenAI-style API works. Enter the base URL and model:\n• OpenRouter: https://openrouter.ai/api/v1 (key at openrouter.ai/keys; free models available)\n• Groq: https://api.groq.com/openai/v1 (key at console.groq.com/keys; free tier)\n• Ollama on your Mac: http://localhost:11434/v1 (no key, model e.g. llama3.2)
+399|The provider returned error {}: {}
+400|Analog Warmth (Tubes)
+401|Acoustic & Vocals
+402|Audiophile Sparkle
+403|Change view: minimal, player, full screen or mini
+404|Tempo and pitch independently
+405|Loop an A-B section  ( [  ]  \ )
+406|Chromatic tuner
+407|Player style: vinyl, cover or cassette
+408|Large VU meters
+409|Player view in window  (⌘⇧V)
+410|Minimal view: library + disc  (⌘⇧M)
+411|⋯ More
+412|Previous track
+413|Next track
+414|Repeat (off / queue / track)
+415|Mark loop start A  ( [ )
+416|Mark loop end B  ( ] )
+417|Toggle A-B loop  ( \ )
+418|Play the whole album
+419|Add album to end of queue
+420|Edit title, artist, year and cover
+421|Show album folder in Finder
+422|Show or hide track table
+423|Showcase: 3D sleeve, disc, back and booklet
+424|Find cover online (iTunes)
+425|Choose cover from a file
+426|Choose music folder and scan it
+427|Widen library / restore
+428|Collapse or expand all artists
+429|Show or hide library
+430|Favorite album (on/off)
+431|Empty the queue
+432|Crossfeed (soft L/R blend for headphones)
+433|ReplayGain (levels volume)
+434|More actions: mini, covers, rescan, skin…
+435|Splits single-image discs (.flac / .ape / .wav with .cue, or SACD .iso) into individual pure FLAC songs:\n• Keeps the original sample rate and bit depth (Bit-Perfect).\n• Embeds metadata and cover in each file inside 'Tracks_FLAC' and re-indexes.
+436|Track too short
+437|No audio data
+438|Only 16 effective bits inside a {}-bit container.
+439|Spectrum cuts off at ≈{} kHz with {} kHz sampling (typical of an upsampled CD).
+440|Content up to ≈{} kHz of a possible {} kHz.
+441|Signal Path Inspector — Bit-Perfect Telemetry
+442| (Direct in-memory DXD pipe)
+443|Rockola — VU meters
+444|The key contains invalid characters (spaces or quotes). Copy it again.
+445|Could not save the key to the macOS Keychain.
+446|The provider rejected the key (401/403). Check it is correct and has permission or credit.
+447|Quota exhausted or too many requests (429). Wait a bit or check your plan.
+448|Model or address not found (404). Check the model name and base URL.
+449|AI is off: add your key in Settings › Artificial intelligence.
+450|Artificial intelligence
+451|🎸 Tuner
+452|  (not understood: {})
+453|Waveform — {}
+454|Parametric EQ — 6 bands
+455|Album showcase
+456|DSP console — 10-band EQ, binaural crossfeed and balance
+457|Edit album metadata
+458|Untitled Album
+459|Saved: this track will open with this tempo and pitch (active, not bit-perfect).
+460|Exclusive mode ON for “{}”.\nOther apps cannot play through this DAC until you turn it off or quit.
+461|Active: {}\nApplied at each track's sample rate (filter ≤2 s). Adds ~23 ms latency and breaks bit-perfect while active.
+462|Change view: full screen, in window, minimal, mini or showcase
+463|Sound, musician and library analysis
+464|Show or hide Library  (⌘L)
+465|Choose music folder
+466|Mark track as favorite
+467|ReplayGain: evens volume between tracks or albums
+468|Double-click: large VU meters
+469|Queue and favorites
+470|Folder scanning
+471|List / Grid
+472|Search and filters
+473|Gemini analysis
+474|Wikipedia review
+475|Lossless FLAC export
+476|Shortcuts
+477|Added {} tracks to the queue.
+478|★ Remove from Favorites
+479|☆ Mark Favorite Track
+480|Starting Bit-Perfect export for: {} - {}
+481|Rockola {} — {}
+482|MusicBrainz — {}
+483|Querying MusicBrainz…\n(read only; no file or library changes)
+484|This feature uses AI and needs your own provider key (Gemini has a free tier; OpenAI, Claude, DeepSeek and others also work).\n\nThe rest of Rockola works without it. Set it up now? You will see how to get the key step by step.
+485|Asking the AI about '{} - {}'...\nPlease wait...
+486|Looking for albums similar to '{} - {}'...
+487|Technical analysis saved to the album record.
+488|No chords found automatically for this track.\n\n1. Copy chords or tabs from LaCuerda.net or Ultimate Guitar.\n2. Click 'Edit / Paste', paste them here (Cmd+V) and press 'Save'.\nThey are stored offline in your library with capo and transposition.
+489|[Tab found on Songsterr]\nArtist: {}\nSong: {}\nTracks:  {}\n\nPress 'Web' above to open it in the browser or 'Edit / Paste' to save your chords offline.
+490|File not found: {}
+491|Cutoff at ≈{} kHz: may indicate a lossy source (MP3/AAC) or a master filter.
+492|Suspicious (lossy source)
+493|2. Dynamic & Gapless Analysis
+494|Dynamics: {}  |  Gapless buffer: {}
+495|3. ReplayGain normalization
+496|4. Parametric DSP equalizer
+497|6. Output interface / DAC
+498|WAITING FOR SIGNAL
+499|Could not connect to the provider (no internet or wrong URL?).
+500|The provider response has an unexpected format.
+501|Base URL (only for “OpenAI-compatible”)
+502|{} Hz · target {} Hz · {} cents
+503|Am F C G   (separate with spaces; 7, m7, maj7, sus4, /bass…)
+504|\n⚠ Ambiguous: a major key and its relative minor share notes; choose by ear which feels like “home”.
+505|\nChords in the key:  
+506|{} BPM
+507|Count: 1 · 2 · 3 · 4 …
+508|Enable EQ (shares the switch with the 10-band one)
+509|Play a track first.
+510|librubberband is missing.\nInstall it with: brew install rubberband
+511|Tempo: {} %
+512|Pitch: {} semitones
+513|{} | {}kHz/{}b | {}
+514|Exclusive mode OFF: other apps can use the DAC again.
+515|Device “{}” not found in CoreAudio.
+516|Active: {}\n\nDisable it (back to bit-perfect)?
+517|Could not load that file.
+518|Play or select a track first.
+519|Only accessible FLAC/WAV/AIFF files are analyzed.
+520|Set A and B first (keys [ and ]).
+521|{}\n\nTempo: ≈{} BPM\nKey: {} (confidence {})\n\nAutomatic estimate: check by ear.
+522|⌕  Find cover online
+523|♩ Metronome
+524|Signal path
+525|+ Add to end of queue
+526|No plays recorded yet.
+527|Split and export tracks to FLAC (best quality)
+528|Select an album in the library first.
+529|Select an album first.
+530|Output changed: exclusive mode was turned off. Turn it on again if you want it on this device.
+531|ON: every 10 minutes new or changed files are searched in the music folder (your files are not touched).
+532|OFF.
+533|All your albums already have a cover.
+534|Searching {} covers...
+535|Press 'Analyze Album (AI)' (needs your key in Settings › Artificial intelligence) to generate the technical sheet and listening guide, or 'Similar' to discover related works.
+536|### AUDIOPHILE RECOMMENDATIONS RELATED TO: {}\n\n
+537|Searching Wikipedia review...
+538|No Wikipedia review found.
+539|Searching lyrics...
+540|Searching '{}'...
+541|Play a song from your library first.
+542|Saved offline ({})
+543|Could not extract the DSD track from the ISO file.
+544|Bypass (unaltered)
+545|Saved. 
+546|✔ The key works (reply: {}).
+547|A C D E G   (notes separated by spaces)
+548|No chords found in the Chords/Tabs tab. Search a tab there first (or type them here).
+549|\nProgression:  | 
+550|Suggestions: 
+551|Rockola can search online for this album's back cover, disc and booklet.\n\n• Sites: musicbrainz.org and coverartarchive.org (free, no account).\n• Only album title and artist are sent.\n• Images are stored in the app cache, not in your music folders.\n• Only happens when you press this button.\n\nAllow it?
+552|Set A and B first (keys [ and ]).
+553|ON: added only when volume or DSP modify the signal (16 or 24 bits depending on the track).
+554|OFF: no added noise; the bit-perfect path is unchanged.
+555|Could not take “{}”
+556|Could not export: {}
+557|Could not analyze: {}
+558|Audio output
+559|Search by album, artist, composer… (⌘F)
+560|Click or drag to seek · right-click: loops and analysis
+561|Frequency spectrum · right-click: equalizer and path
+562|Cover of what is playing · right-click: actions
+563|Signal path: click for details
+564|Click: play / pause · right-click: disc actions
+565|▾ History
+566|Could not connect to the station:\n{}
+567|The queue is empty.
+568|No {} for this track. Open it in the main window to load it.
+569|\nExport complete: {} FLAC tracks saved in {}
+570|No MusicBrainz matches for this album.
+571|Could not query MusicBrainz: {}
+572|Show or hide queue and tabs  (⌘⇧L)
+573|Year: {}
+574|⧉ {} more version(s): {}
+575|Automatic analysis failed:\n{}
+576|Translation: today's free quota is used up (try again tomorrow).
+577|Translation: offline or service unavailable.
+578|Play a local song first to search its lyrics.
+579|Rockola is complete without AI. Adding your own key enables album analysis,\nrelated albums and automatic chords. Your key is stored in the macOS Keychain,\nnever in files or inside the app.
+580|Could not open the audio input. Allow Microphone in Settings > Privacy & Security > Microphone and check the input. ({})
+581|Notes
+582|Tap
+583|Could not open the output: {}
+584|{} kHz
+585|Spin: off
+586|Disc: CD
+587|Disc: vinyl
+588|Pseudo-3D sleeve · spine 
+589|⚠ While active the path is no longer bit-perfect.\nWhen off, audio is untouched.
+590|Each loop pass raises tempo toward the target.\nStarts at the tempo set above (e.g. 60%).
+591|⚠ Not bit-perfect: volume {}%
+592|⚠ Not bit-perfect: {}
+593|RG TRACK
+594| (used exclusively by process {}).
+595|CUE segment cannot be analyzed.
+596|Moves between tracks without gaps.
+597|Queue, history and favorite albums/tracks.
+598|Compact window with controls and cover.
+599|Skip 10 seconds forward or back.
+600|Play/pause, next and previous from keyboard and macOS Now Playing.
+601|Soft channel blend for headphone listening.
+602|Evens volume between tracks without compression.
+603|Avoids quantization distortion when volume or DSP modify the signal. Off by default; never acts at 100% volume without DSP.
+604|Adjusts left/right balance (in the equalizer).
+605|Reserves the current DAC for this app (CoreAudio). Off by default; press again to release.
+606|Output selector
+607|Choose the DAC or audio device (bottom bar).
+608|Waveform
+609|Progress bar with waveform; click to seek.
+610|Spectrum and VU meters
+611|Real-time spectrum analyzer and VU meters.
+612|Vinyl / cover
+613|Spinning vinyl disc or cover depending on skin.
+614|Light and dark themes (Settings tab).
+615|Dynamic range (DR)
+616|Dynamic range score of each track, next to technical data.
+617|Imports your music: FLAC, WAV, AIFF, MP3, M4A, APE, WV, DSD, CUE and ISO (SACD).
+618|Change how your albums are shown.
+619|Search by text and filter by favorites, Hi-Res or SACD/CUE.
+620|Edit album
+621|Change artist, title and year.
+622|AI-generated technical sheet and listening guide.
+623|Album review from Wikipedia.
+624|Find tabs, transpose and autoscroll.
+625|High-quality live stations.
+626|AUDIOPHILE EXTRACTOR AND CONVERTER (LOSSLESS FLAC)
+627|Updating library index...
+628|\nERROR during export: {}
+629|Date: {}   Country: {}   Status: {}
+630|Barcode: {}
+631|Media: {}   Tracks: {}
+632|Type: {}   First release: {}
+633|{} tracks  ·  {} h of music
+634|Rockola can translate lyrics line by line when the song is in another language.\n\n• Service: MyMemory (api.mymemory.translated.net), free, no account; daily limit.\n• Only the lyrics text is sent.\n• Translations are saved in your library; offline, saved ones are used.\n\nEnable it?
+635|No lyrics found for this song.
+636|Error connecting to the lyrics server: {}
+637|No audio input
+638|No scale fits those notes.
+639|: {} read.
+640|capo {}: {}/{} open shapes ({}…)
+641|Could not open the output: {} (exclusive mode on?)
+642|Disc
+643|Booklet
+644|Extras
+645|from your folder or downloaded
+646|Disc (from your folder or downloaded)
+647|Back cover (from your folder or downloaded)
+648|Back cover generated from the track list
+649|Extra {} of {} · {} · ← → to browse
+650|Page {} of {} · ← → to browse
+651|The queue is empty. Double-click any song or press '▶ All'.
+652|MusicBrainz returned HTTP {}
+653|Label: {}   Catalog: {}
+654|DISC {}
+655|No online cover found for this disc.
+656|Track {}
+657|Error: {}
+658|Vinyl generated from the cover
+659|CD generated from the cover
+660|\nOther editions of this disc:
+661|Covers: {}/{}...
+662|{} covers
+663|No extras yet. Press “☁ Find online” to fetch trays, extra discs, prints and more.
+664|This album has no booklet.\nSave its pages (JPG/PNG) in a “booklet” or “scans” subfolder\nof the album, or with names like booklet-01.jpg.
+665|Could not extract track {} from ISO.
+666|Scanning... {}
+667|Source: {}
+668|… and {} more tracks
+669|{} tracks · {} min
+670|No exact title and artist match on MusicBrainz.
+671|The album was found, but has no extra images published.
+672|Downloaded {} images from {} edition(s) (match: {}).
+673|No image could be downloaded.
+674|Offline or service unavailable ({}). Nothing changed.
+675|major (Ionian)
+676|natural minor (Aeolian)
+677|harmonic minor
+678|melodic minor
+679|major pentatonic
+680|minor pentatonic
+681|outside the key (modal borrowing or color)
+682|Local playback (MP3, FLAC, WAV…)
+683|Library, search and play queue
+684|FLAC
+685|Find lyrics
+686|Bit-Perfect
+687|Translation
+688|Pop
+689|Rock
+690|Jazz
+691|Flat
+692|Shuffle
+693|Repeat
+694|Off
+695|Volume
+696|Output
+697|Music
+698|Settings
+699|Views
+700|Stop
+701|Start
+702|Close
+703|OK
+704|Open
+705|Time
+706|Count
+707|Sensitivity
+708|Guitar
+709|Bass
+710|Ukulele
+711|Chromatic
+712|Back cover
+713|3D sleeve
+714|Spin
+715|Frequency
+716|Gain
+717|Type
+718|Peak
+719|Low shelf
+720|High shelf
+721|Preset:
+722|Provider
+723|SOUND
+724|LIBRARY
+725|APPEARANCE
+726|German
+727|French
+728|Japanese
+729|Portuguese
+730|generated
+731|Flat (Bit-Perfect)
+732|Deep Bass
+733|Review
+734|to 90%
+735|to 100%
+736|to 110%
