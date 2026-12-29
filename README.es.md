@@ -28,6 +28,9 @@ Los datos (biblioteca, carátulas) se guardan en `~/Library/Application Support/
 python3 build_release.py --install
 ```
 
+## Desarrollo
+Rockola fue escrita con la asistencia de IA (Claude, de Anthropic); el autor dirige las decisiones de diseño y producto.
+
 ## Licencia
 Rockola es software libre bajo la **GNU General Public License v3.0 o posterior** (GPL-3.0-or-later). Consulta [LICENSE](LICENSE) y [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 Tu música y las carátulas de tu biblioteca no forman parte del proyecto ni se distribuyen con él.
