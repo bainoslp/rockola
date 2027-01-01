@@ -2526,7 +2526,9 @@ class ProAudioEngine:
                 rng = self._dither_rng
                 noise = (rng.random(processed.shape, dtype=np.float32) - rng.random(processed.shape, dtype=np.float32)) * lsb
                 processed = processed + noise
-            if np.max(np.abs(processed)) > 0.99:
+            # Limitador suave solo si la señal fue modificada (ganancia/DSP); en ruta pura no se toca ni una muestra.
+            _modified = (abs(gain - 1.0) > 1e-6 or self.eq.enabled or self.eq.crossfeed_enabled or abs(self.eq.balance_lr) >= 0.01 or self.stretch_active or self.conv is not None)
+            if _modified and np.max(np.abs(processed)) > 0.99:
                 processed = np.tanh(processed)
             fi = getattr(self, "_fade_in", 0)
             if fi > 0:  # fundido corto tras un salto A-B / cambio de tempo: sin chasquido
@@ -2792,11 +2794,17 @@ class SignalPathDialog(ctk.CTkToplevel):
 
         tr = engine.current_track
         is_pure = (not engine.stretch_active and engine.conv is None and not engine.eq.enabled and not engine.replaygain_enabled and not engine.eq.crossfeed_enabled and abs(engine.eq.balance_lr) < 0.01)
+        # Solo es bit-perfect si el archivo se lee directo (sin ffmpeg/DSD/ISO/CUE convertido ni streaming) y no hay dither.
+        _fp = str((tr or {}).get("file_path") or "")
+        _direct = bool(tr) and "::" not in _fp and Path(_fp).suffix.lower() in DIRECT_SF_EXTS and Path(_fp).suffix.lower() != ".ogg" and not engine.is_native_dsd_pipe and not getattr(engine, "is_stream_mode", False)
+        is_pure = is_pure and _direct and not engine.dither_enabled
         status_color = "#8b5cf6" if is_pure else "#10b981"
         if is_pure and abs(engine.volume - 1.0) < 1e-6:
             status_title = "★ RUTA LOSSLESS BIT-PERFECT"
         elif is_pure:
             status_title = "● RUTA SIN DSP (VOLUMEN DIGITAL ACTIVO)"
+        elif not _direct and not engine.stretch_active and engine.conv is None and not engine.eq.enabled and not engine.eq.crossfeed_enabled:
+            status_title = "● SIN DSP, PERO NO BIT-PERFECT (FORMATO CONVERTIDO/COMPRIMIDO)"
         else:
             status_title = "✦ RUTA DSP DE ALTA PRECISIÓN (FLOAT 32-BIT; EQ EN 64-BIT)"
 

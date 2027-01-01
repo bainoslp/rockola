@@ -4,7 +4,7 @@ import json
 import threading
 import urllib.request
 
-APP_VERSION = "0.1.0"
+APP_VERSION = "0.1.1"
 GITHUB_USER = "bainoslp"          # usuario de GitHub (repo: rockola)
 GITHUB_REPO = "rockola"
 CHECK_DELAY_S = 3
