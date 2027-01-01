@@ -9,6 +9,10 @@ Reproductor de música para Mac pensado para audiófilos y músicos: reproducci�
 ## Descargar
 Baja la última versión desde [Releases](https://github.com/bainoslp/rockola/releases/latest). La app no está firmada por Apple: la primera vez, clic derecho > **Abrir**.
 
+## Frecuencia y bit-perfect
+
+Con EQ, volumen, ReplayGain, crossfeed, balance, tempo/tono y convolución apagados, y un archivo FLAC/WAV/AIFF directo, Rockola envía las muestras sin modificar y cambia el dispositivo de salida a la frecuencia del archivo. El cambio automático de frecuencia funciona desde la 0.1.2; en la 0.1.0 y la 0.1.1 no funcionaba por un error. Verificado por software y leyendo la frecuencia nominal de CoreAudio en los altavoces integrados; sin verificación con hardware de medición ni DACs externos.
+
 ## Apoyo
 Rockola es gratis. Si te gusta, puedes [apoyar su desarrollo en Ko-fi](https://ko-fi.com/bainoslp).
 

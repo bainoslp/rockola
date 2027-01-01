@@ -9,6 +9,10 @@ A music player for Mac built for audiophiles and musicians: gapless playback, gr
 ## Download
 Get the latest version from [Releases](https://github.com/bainoslp/rockola/releases/latest). The app is not signed by Apple: the first time, right-click > **Open**.
 
+## Sample rate and bit-perfect
+
+With EQ, volume, ReplayGain, crossfeed, balance, tempo/pitch and convolution off, and a direct FLAC/WAV/AIFF file, Rockola sends the samples unmodified and switches the output device to the file's sample rate. The automatic sample-rate switching works since 0.1.2; in 0.1.0 and 0.1.1 it did not work because of a bug. Verified in software and by reading CoreAudio's nominal rate on the built-in speakers; not verified with measurement hardware or external DACs.
+
 ## Support
 Rockola is free. If you enjoy it, you can [support its development on Ko-fi](https://ko-fi.com/bainoslp).
 

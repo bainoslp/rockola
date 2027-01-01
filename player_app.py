@@ -2405,13 +2405,14 @@ class ProAudioEngine:
                 stream_kwargs["device"] = self.output_device_index
             # CoreAudio: ajustar la frecuencia del DAC a la del archivo (evita que macOS remuestree).
             try:
-                stream_kwargs["extra_settings"] = sd.CoreAudioSettings(change_device_parameters=True, fail_on_error=False)
-            except Exception:
-                pass
+                stream_kwargs["extra_settings"] = sd.CoreAudioSettings(change_device_parameters=True)
+            except Exception as _e:
+                print(f"[Rockola] No se pudo configurar CoreAudio (frecuencia del DAC): {_e!r}", file=sys.stderr)
 
             try:
                 self.stream = sd.OutputStream(**stream_kwargs)
-            except Exception:
+            except Exception as _e:
+                print(f"[Rockola] Abrir el stream con ajuste de frecuencia del DAC falló; se abre sin él: {_e!r}", file=sys.stderr)
                 stream_kwargs.pop("extra_settings", None)
                 self.stream = sd.OutputStream(**stream_kwargs)
             self.stream.start()
